@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T15:01:45.617412+00:00",
-  "total_found": 51759,
-  "checked": 51759,
+  "updated": "2026-12-16T14:51:25.141991+00:00",
+  "total_found": 52955,
+  "checked": 52955,
   "errors": 0,
   "failed_regions": [
     "us",
@@ -12,92 +12,72 @@
   "complete": false,
   "results": [
     {
-      "symbol": "UPBD",
-      "name": "Upbound Group, Inc.",
+      "symbol": "PRIF-PD",
+      "name": "Priority Income Fund, Inc.",
       "currency": "USD",
-      "price": 31.78,
-      "price_eur": 29.53,
-      "date": "2026-12-11",
+      "price": 25.72,
+      "price_eur": 24.01,
+      "date": "2026-12-15",
       "ema20": null,
       "macd": true
     },
     {
-      "symbol": "SMID",
-      "name": "Smith-Midland Corporation",
+      "symbol": "MEJHF",
+      "name": "Meiji Holdings Co., Ltd.",
       "currency": "USD",
-      "price": 27.8,
-      "price_eur": 25.83,
-      "date": "2026-12-11",
+      "price": 30.2,
+      "price_eur": 28.19,
+      "date": "2026-12-15",
       "ema20": null,
       "macd": true
     },
     {
-      "symbol": "RGCO",
-      "name": "RGC Resources, Inc.",
-      "currency": "USD",
-      "price": 25.36,
-      "price_eur": 23.56,
-      "date": "2026-12-11",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "PRMRY",
-      "name": "Paramount Resources Ltd.",
-      "currency": "USD",
-      "price": 20.7,
-      "price_eur": 19.23,
-      "date": "2026-12-11",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "MCBK",
-      "name": "Madison County Financial, Inc.",
-      "currency": "USD",
-      "price": 33.68,
-      "price_eur": 31.3,
-      "date": "2026-12-11",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "X06.MU",
-      "name": "Versant Media Group, Inc.",
-      "currency": "EUR",
-      "price": 34.8,
-      "price_eur": 34.8,
-      "date": "2026-12-11",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "X06.F",
-      "name": "Versant Media Group, Inc.",
-      "currency": "EUR",
-      "price": 34.6,
-      "price_eur": 34.6,
-      "date": "2026-12-11",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "X06.DU",
-      "name": "Versant Media Group Inc",
-      "currency": "EUR",
-      "price": 34.4,
-      "price_eur": 34.4,
-      "date": "2026-12-11",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "RYA.IR",
+      "symbol": "RYAI.XC",
       "name": "Ryanair Holdings plc",
       "currency": "EUR",
-      "price": 27.35,
-      "price_eur": 27.35,
-      "date": "2026-12-11",
+      "price": 26.52,
+      "price_eur": 26.52,
+      "date": "2026-12-16",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "HVPEL.XC",
+      "name": "HarbourVest Global Private Equity Ltd.",
+      "currency": "GBp",
+      "price": 3185.0,
+      "price_eur": 37.97,
+      "date": "2026-12-16",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "ASLL.XC",
+      "name": "Aberforth Smaller Companies Trust Plc",
+      "currency": "GBp",
+      "price": 1810.0,
+      "price_eur": 21.58,
+      "date": "2026-12-16",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "3HCS.L",
+      "name": "WisdomTree Copper 3x Daily Short",
+      "currency": "USD",
+      "price": 25.4,
+      "price_eur": 23.71,
+      "date": "2026-12-16",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "BOLD.ST",
+      "name": "21shares Bitcoin Gold ETP",
+      "currency": "SEK",
+      "price": 363.88,
+      "price_eur": 31.81,
+      "date": "2026-12-16",
       "ema20": null,
       "macd": true
     }
