@@ -1,23 +1,24 @@
 {
-  "updated": "2026-12-18T05:46:16.301480+00:00",
-  "total_found": 61201,
-  "checked": 61200,
-  "errors": 1,
+  "updated": "2026-12-19T04:45:49.023341+00:00",
+  "total_found": 59450,
+  "checked": 59450,
+  "errors": 0,
   "failed_regions": [
     "us",
     "de",
     "fr",
-    "it"
+    "it",
+    "at"
   ],
   "complete": false,
   "results": [
     {
-      "symbol": "TCMD",
-      "name": "Tactile Systems Technology, Inc.",
+      "symbol": "UPBD",
+      "name": "Upbound Group, Inc.",
       "currency": "USD",
-      "price": 29.34,
-      "price_eur": 27.33,
-      "date": "2026-12-17",
+      "price": 33.72,
+      "price_eur": 31.42,
+      "date": "2026-12-18",
       "ema20": null,
       "macd": true
     },
@@ -26,28 +27,98 @@
       "name": "Oxford Square Capital Corp. 5.50% Notes due 2028",
       "currency": "USD",
       "price": 24.29,
-      "price_eur": 22.62,
-      "date": "2026-12-17",
+      "price_eur": 22.64,
+      "date": "2026-12-18",
       "ema20": null,
       "macd": true
     },
     {
-      "symbol": "X36.SG",
-      "name": "Friedman Industries Inc",
+      "symbol": "MLGF",
+      "name": "Malaga Financial Corporation",
+      "currency": "USD",
+      "price": 22.75,
+      "price_eur": 21.2,
+      "date": "2026-12-18",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "0RA8.IL",
+      "name": "Elis SA",
       "currency": "EUR",
-      "price": 35.6,
-      "price_eur": 35.6,
-      "date": "2026-12-17",
+      "price": 25.35,
+      "price_eur": 25.35,
+      "date": "2026-12-18",
       "ema20": null,
       "macd": true
     },
     {
-      "symbol": "SPVBUSAKL.CO",
-      "name": "Sparinvest - Index Bæredygtige USA KL",
-      "currency": "DKK",
-      "price": 153.4,
-      "price_eur": 20.5,
-      "date": "2026-12-17",
+      "symbol": "0QNM.L",
+      "name": "Adecco Group AG",
+      "currency": "CHF",
+      "price": 26.52,
+      "price_eur": 28.51,
+      "date": "2026-12-18",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "0GDR.IL",
+      "name": "UNIQA Insurance Group AG",
+      "currency": "EUR",
+      "price": 21.375,
+      "price_eur": 21.38,
+      "date": "2026-12-18",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "0EV1.L",
+      "name": "Carnival Corporation Ltd.",
+      "currency": "USD",
+      "price": 31.4,
+      "price_eur": 29.26,
+      "date": "2026-12-18",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "YF1.F",
+      "name": "Asahi Yukizai Corporation",
+      "currency": "EUR",
+      "price": 34.53,
+      "price_eur": 34.53,
+      "date": "2026-12-18",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "KABE-B.ST",
+      "name": "KABE Group AB (publ.)",
+      "currency": "SEK",
+      "price": 293.0,
+      "price_eur": 25.89,
+      "date": "2026-12-18",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "UQA.VI",
+      "name": "UNIQA Insurance Group AG",
+      "currency": "EUR",
+      "price": 21.3,
+      "price_eur": 21.3,
+      "date": "2026-12-18",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "KGN.WA",
+      "name": "Zespól Elektrocieplowni Wroclawskich KOGENERACJA S.A.",
+      "currency": "PLN",
+      "price": 114.0,
+      "price_eur": 25.61,
+      "date": "2026-12-18",
       "ema20": null,
       "macd": true
     }
