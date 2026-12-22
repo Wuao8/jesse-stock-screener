@@ -1,124 +1,123 @@
 {
-  "updated": "2026-12-19T04:45:49.023341+00:00",
-  "total_found": 59450,
-  "checked": 59450,
-  "errors": 0,
+  "updated": "2026-12-22T08:14:38.571360+00:00",
+  "total_found": 54641,
+  "checked": 54640,
+  "errors": 1,
   "failed_regions": [
     "us",
+    "gb",
     "de",
-    "fr",
-    "it",
-    "at"
+    "it"
   ],
   "complete": false,
   "results": [
     {
-      "symbol": "UPBD",
-      "name": "Upbound Group, Inc.",
+      "symbol": "PMDIY",
+      "name": "Pro Medicus Limited",
       "currency": "USD",
-      "price": 33.72,
-      "price_eur": 31.42,
-      "date": "2026-12-18",
+      "price": 31.64,
+      "price_eur": 29.61,
+      "date": "2026-12-21",
       "ema20": null,
       "macd": true
     },
     {
-      "symbol": "OXSQG",
-      "name": "Oxford Square Capital Corp. 5.50% Notes due 2028",
-      "currency": "USD",
-      "price": 24.29,
-      "price_eur": 22.64,
-      "date": "2026-12-18",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "MLGF",
-      "name": "Malaga Financial Corporation",
-      "currency": "USD",
-      "price": 22.75,
-      "price_eur": 21.2,
-      "date": "2026-12-18",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "0RA8.IL",
-      "name": "Elis SA",
+      "symbol": "Y84.F",
+      "name": "Ingram Micro Holding Corporation",
       "currency": "EUR",
-      "price": 25.35,
-      "price_eur": 25.35,
-      "date": "2026-12-18",
+      "price": 25.6,
+      "price_eur": 25.6,
+      "date": "2026-12-21",
       "ema20": null,
       "macd": true
     },
     {
-      "symbol": "0QNM.L",
+      "symbol": "Y00.F",
+      "name": "LM PAY S.A.",
+      "currency": "EUR",
+      "price": 34.0,
+      "price_eur": 34.0,
+      "date": "2026-12-21",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "MTU.PA",
+      "name": "Manitou BF SA",
+      "currency": "EUR",
+      "price": 21.35,
+      "price_eur": 21.35,
+      "date": "2026-12-21",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "JCQ.PA",
+      "name": "Jacquet Metals SA",
+      "currency": "EUR",
+      "price": 22.3,
+      "price_eur": 22.3,
+      "date": "2026-12-21",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "R4.MC",
+      "name": "Renta 4 Banco, S.A.",
+      "currency": "EUR",
+      "price": 21.9,
+      "price_eur": 21.9,
+      "date": "2026-12-21",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "ADEN.SW",
       "name": "Adecco Group AG",
       "currency": "CHF",
       "price": 26.52,
-      "price_eur": 28.51,
-      "date": "2026-12-18",
+      "price_eur": 28.62,
+      "date": "2026-12-21",
       "ema20": null,
       "macd": true
     },
     {
-      "symbol": "0GDR.IL",
-      "name": "UNIQA Insurance Group AG",
+      "symbol": "DTE.VI",
+      "name": "Deutsche Telekom AG",
       "currency": "EUR",
-      "price": 21.375,
+      "price": 28.0,
+      "price_eur": 28.0,
+      "date": "2026-12-21",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "ATT.VI",
+      "name": "AT&T Inc.",
+      "currency": "EUR",
+      "price": 21.75,
+      "price_eur": 21.75,
+      "date": "2026-12-21",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "ADEN.VI",
+      "name": "Adecco Group AG",
+      "currency": "EUR",
+      "price": 28.34,
+      "price_eur": 28.34,
+      "date": "2026-12-21",
+      "ema20": null,
+      "macd": true
+    },
+    {
+      "symbol": "UQA.PR",
+      "name": "UNIQA Insurance Group AG",
+      "currency": "CZK",
+      "price": 523.0,
       "price_eur": 21.38,
-      "date": "2026-12-18",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "0EV1.L",
-      "name": "Carnival Corporation Ltd.",
-      "currency": "USD",
-      "price": 31.4,
-      "price_eur": 29.26,
-      "date": "2026-12-18",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "YF1.F",
-      "name": "Asahi Yukizai Corporation",
-      "currency": "EUR",
-      "price": 34.53,
-      "price_eur": 34.53,
-      "date": "2026-12-18",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "KABE-B.ST",
-      "name": "KABE Group AB (publ.)",
-      "currency": "SEK",
-      "price": 293.0,
-      "price_eur": 25.89,
-      "date": "2026-12-18",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "UQA.VI",
-      "name": "UNIQA Insurance Group AG",
-      "currency": "EUR",
-      "price": 21.3,
-      "price_eur": 21.3,
-      "date": "2026-12-18",
-      "ema20": null,
-      "macd": true
-    },
-    {
-      "symbol": "KGN.WA",
-      "name": "Zespól Elektrocieplowni Wroclawskich KOGENERACJA S.A.",
-      "currency": "PLN",
-      "price": 114.0,
-      "price_eur": 25.61,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "ema20": null,
       "macd": true
     }
